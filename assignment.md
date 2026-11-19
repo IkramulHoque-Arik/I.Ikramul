@@ -57,19 +57,16 @@ $$
 RMS বেগের সূত্র বসিয়ে পাই,
 
 $$
+\begin{aligned}
 \frac{r_A}{r_B}
-=
-\frac{\sqrt{\frac{3RT}{M_A}}}
-{\sqrt{\frac{3RT}{M_B}}}
+&= \frac{u_A}{u_B} \\
+&= \frac{\sqrt{\frac{3RT}{M_A}}}
+{\sqrt{\frac{3RT}{M_B}}} \\
+&= \sqrt{\frac{M_B}{M_A}}
+\end{aligned}
 $$
 
-একই তাপমাত্রায় $3RT$ ধ্রুবক। তাই,
-
-$$
-\frac{r_A}{r_B}
-=
-\sqrt{\frac{M_B}{M_A}}
-$$
+একই তাপমাত্রায় $3RT$ ধ্রুবক হওয়ায় সরলীকরণ করে পাই:
 
 অতএব,
 
